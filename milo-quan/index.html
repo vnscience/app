@@ -521,8 +521,24 @@
 
                     <!-- Danger Zone -->
                     <div class="bg-rose-50/50 p-6 rounded-2xl border border-rose-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div>
+                            <h3 class="font-bold text-rose-700 flex items-center gap-2">
+                                <i class="fa-solid fa-triangle-exclamation"></i> Đặt lại dữ liệu mẫu
+                            </h3>
+                            <p class="text-xs text-rose-600 mt-1">Thao tác này sẽ khôi phục toàn bộ hàng hóa, dịch vụ, bàn và đơn hàng về mặc định ban đầu.</p>
+                        </div>
+                        <button onclick="resetToSampleData()" class="px-4 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-sm font-semibold shadow-sm shrink-0 transition-colors">
+                            <i class="fa-solid fa-rotate-left mr-1.5"></i> Khôi phục mặc định
+                        </button>
+                    </div>
+                </section>
+
+            </main>
+        </div>
+    </div>
+
     <!-- Mobile Floating Cart Bar (Only visible on POS tab with items) -->
-    <div id="mobile-cart-bar" class="md:hidden fixed bottom-[62px] left-3 right-3 z-30 hidden">
+    <div id="mobile-cart-bar" class="md:hidden fixed bottom-[68px] left-3 right-3 z-40 hidden">
         <button onclick="scrollToCart()" class="w-full bg-milo-green text-white px-4 py-3 rounded-2xl shadow-xl flex items-center justify-between active:scale-[0.98] transition-transform">
             <div class="flex items-center gap-2.5">
                 <span class="w-7 h-7 rounded-full bg-white/20 flex items-center justify-center text-xs font-extrabold" id="mobile-cart-count">0</span>
